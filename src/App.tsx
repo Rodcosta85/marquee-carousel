@@ -18,8 +18,11 @@ const App = () => {
     <div className="py-10 bg-gray-50">
       <h2 className="text-center text-xl font-bold mb-8">Our Partners</h2>
       
-      {/* Standard Marquee */}
+      {/* mapeamento do carrossel com as imagens levando pauseOnHover como prop */}
+      {/* O componente "Marquee" nesse caso funciona como se fosse outro elemento de html, com tags de abertura e fechamento da mesma, inves de ser a tradicional self-closing */}
       <Marquee pauseOnHover={true} className="bg-white py-4">
+
+        {/* "LOGOS" é passado para dentro de Marquee, e dentro do componente em si isso vai ser representado por "children" */}
         {LOGOS.map((logo, idx) => (
           <img 
             key={idx} 

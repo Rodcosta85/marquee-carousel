@@ -1,9 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-    /* 1. Use '--animate-marquee' so Tailwind creates the class '.animate-marquee'
-      2. Use 'to' instead of '100%' for cleaner syntax
-    */
+    /* animações precisam de "--animate-" antes do nome que queremos dar */
     --animate-marquee: marquee 25s linear infinite;
     --animate-marquee-reverse: marquee-reverse 25s linear infinite;
 
